@@ -1,0 +1,103 @@
+<mxfile host="65bd71144e">
+    <diagram name="UML Class Diagram" id="uml1">
+        <mxGraphModel dx="1456" dy="795" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="student" value="Student" style="swimlane;childLayout=stackLayout;startSize=30;horizontal=1;resizeParent=1;collapsible=0;fontStyle=1;fillColor=#AED6F1;" parent="1" vertex="1">
+                    <mxGeometry x="100" y="300" width="180" height="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="2" value="- studentId : int" style="shape=rectangle;fillColor=#ffffff;strokeColor=#000000;align=left;" parent="student" vertex="1">
+                    <mxGeometry y="30" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="- firstName : string" style="shape=rectangle;fillColor=#f2f2f2;strokeColor=#000000;align=left;" parent="student" vertex="1">
+                    <mxGeometry y="50" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" value="- lastName : string" style="shape=rectangle;fillColor=#ffffff;strokeColor=#000000;align=left;" parent="student" vertex="1">
+                    <mxGeometry y="70" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="+ enroll(subject): void" style="shape=rectangle;fillColor=#f2f2f2;strokeColor=#000000;align=left;" parent="student" vertex="1">
+                    <mxGeometry y="90" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" value="+ getMarks(): List&lt;Mark&gt;" style="shape=rectangle;fillColor=#ffffff;strokeColor=#000000;align=left;" parent="student" vertex="1">
+                    <mxGeometry y="110" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="group" value="Group" style="swimlane;childLayout=stackLayout;startSize=30;horizontal=1;resizeParent=1;collapsible=0;fontStyle=1;fillColor=#AED6F1;" parent="1" vertex="1">
+                    <mxGeometry x="400" y="500" width="180" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" value="- groupId : int" style="shape=rectangle;fillColor=#ffffff;strokeColor=#000000;align=left;" parent="group" vertex="1">
+                    <mxGeometry y="30" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" value="- name : string" style="shape=rectangle;fillColor=#f2f2f2;strokeColor=#000000;align=left;" parent="group" vertex="1">
+                    <mxGeometry y="50" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" value="+ addStudent(s:Student)" style="shape=rectangle;fillColor=#ffffff;strokeColor=#000000;align=left;" parent="group" vertex="1">
+                    <mxGeometry y="70" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="subject" value="Subject" style="swimlane;childLayout=stackLayout;startSize=30;horizontal=1;resizeParent=1;collapsible=0;fontStyle=1;fillColor=#AED6F1;" parent="1" vertex="1">
+                    <mxGeometry x="500" y="150" width="180" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" value="- subjectId : int" style="shape=rectangle;fillColor=#ffffff;strokeColor=#000000;align=left;" parent="subject" vertex="1">
+                    <mxGeometry y="30" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" value="- title : string" style="shape=rectangle;fillColor=#f2f2f2;strokeColor=#000000;align=left;" parent="subject" vertex="1">
+                    <mxGeometry y="50" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="teacher" value="Teacher" style="swimlane;childLayout=stackLayout;startSize=30;horizontal=1;resizeParent=1;collapsible=0;fontStyle=1;fillColor=#AED6F1;" parent="1" vertex="1">
+                    <mxGeometry x="800" y="150" width="180" height="110" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" value="- teacherId : int" style="shape=rectangle;fillColor=#ffffff;strokeColor=#000000;align=left;" parent="teacher" vertex="1">
+                    <mxGeometry y="30" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" value="- firstName : string" style="shape=rectangle;fillColor=#f2f2f2;strokeColor=#000000;align=left;" parent="teacher" vertex="1">
+                    <mxGeometry y="50" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="14" value="- lastName : string" style="shape=rectangle;fillColor=#ffffff;strokeColor=#000000;align=left;" parent="teacher" vertex="1">
+                    <mxGeometry y="70" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="mark" value="Mark" style="swimlane;childLayout=stackLayout;startSize=30;horizontal=1;resizeParent=1;collapsible=0;fontStyle=1;fillColor=#AED6F1;" parent="1" vertex="1">
+                    <mxGeometry x="100" y="100" width="180" height="130" as="geometry"/>
+                </mxCell>
+                <mxCell id="15" value="- markId : int" style="shape=rectangle;fillColor=#ffffff;strokeColor=#000000;align=left;" parent="mark" vertex="1">
+                    <mxGeometry y="30" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="16" value="- studentId : int" style="shape=rectangle;fillColor=#f2f2f2;strokeColor=#000000;align=left;" parent="mark" vertex="1">
+                    <mxGeometry y="50" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="17" value="- subjectId : int" style="shape=rectangle;fillColor=#ffffff;strokeColor=#000000;align=left;" parent="mark" vertex="1">
+                    <mxGeometry y="70" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="18" value="- date : Date" style="shape=rectangle;fillColor=#f2f2f2;strokeColor=#000000;align=left;" parent="mark" vertex="1">
+                    <mxGeometry y="90" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="subjteacher" value="SubjectTeacher" style="swimlane;childLayout=stackLayout;startSize=30;horizontal=1;resizeParent=1;collapsible=0;fontStyle=1;fillColor=#AED6F1;" parent="1" vertex="1">
+                    <mxGeometry x="800" y="400" width="180" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="19" value="- subjectId : int" style="shape=rectangle;fillColor=#ffffff;strokeColor=#000000;align=left;" parent="subjteacher" vertex="1">
+                    <mxGeometry y="30" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" value="- teacherId : int" style="shape=rectangle;fillColor=#f2f2f2;strokeColor=#000000;align=left;" parent="subjteacher" vertex="1">
+                    <mxGeometry y="50" width="180" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="21" parent="1" source="mark" target="student" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="22" parent="1" source="mark" target="subject" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="23" parent="1" source="student" target="group" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="24" parent="1" source="subjteacher" target="subject" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="25" parent="1" source="subjteacher" target="teacher" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="26" parent="1" source="subjteacher" target="group" edge="1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

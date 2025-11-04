@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>WhatsApp UI Clone</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+<div class="app">
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div class="top-icons">
+      <div class="icon-container active">
+        <i class="fa-solid fa-inbox"></i>
+        <span class="badge">5</span>
+      </div>
+      <i class="fa-solid fa-bullseye"></i>
+      <i class="fa-solid fa-comments"></i>
+      <i class="fa-solid fa-user-group"></i>
+    </div>
+    <div class="middle-icon">
+      <div class="circle"></div>
+    </div>
+    <div class="bottom-icons">
+      <i class="fa-solid fa-gear"></i>
+      <img src="./img/image.png" alt="Profile" class="profile-pic">
+    </div>
+  </div>
+
+  <!-- Left Chat List Area -->
+  <div class="left-panel">
+    <div class="wa-header">
+      <div class="wa-title-row">
+        <h2>WhatsApp</h2>
+        <div class="wa-icons">
+          <i class="fa-solid fa-square-plus"></i>
+          <i class="fa-solid fa-ellipsis-vertical"></i>
+        </div>
+      </div>
+
+      <div class="wa-search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" placeholder="Search or start a new chat">
+      </div>
+
+      <div class="wa-filters">
+        <button class="active">All</button>
+        <button>Unread</button>
+        <button>Favorites</button>
+        <button>Groups</button>
+      </div>
+
+      <div class="wa-links">
+        <div><i class="fa-solid fa-lock"></i> Locked chats</div>
+        <div><i class="fa-solid fa-box-archive"></i> Archived</div>
+      </div>
+    </div>
+
+<ul class="chat-list">
+  <li class="chat active">
+    <i class="fa-solid fa-circle-user"></i>
+    <div>
+      <span class="chat-name">SOS 👀</span>
+      <span class="last-msg"> sameee 💕
+we need a drama... </span>
+    </div>
+    <span class="chat-time">1:23 PM</span>
+  </li>
+  
+  <li class="chat">
+    <i class="fa-solid fa-user-group"></i>
+    <div>
+      <span class="chat-name">group chat</span>
+      <span class="last-msg">nesma:🧸 Sticker</span>
+    </div>
+    <span class="chat-time">10:24 AM</span>
+  </li>
+  
+  <li class="chat">
+    <i class="fa-solid fa-circle-user"></i>
+    <div>
+      <span class="chat-name"> Mumy </span>
+      <span class="last-msg"> ✔✔ 📞 Video</span>
+    </div>
+    <span class="chat-time">9:05 AM</span>
+  </li>
+  
+  <li class="chat">
+    <img src="./img/_.jpeg" alt="avatar">
+    <div>
+      <span class="chat-name"> BFF </span>
+      <span class="last-msg"><i class="fa-solid fa-image"></i> photo </span>
+    </div>
+    <span class="chat-time">Yesterday</span>
+  </li>
+  
+  <li class="chat">
+    <img src="https://i.pravatar.cc/40?img=3" alt="avatar">
+    <div>
+      <span class="chat-name"> BRO </span>
+      <span class="last-msg">📞 Video</span>
+    </div>
+    <span class="chat-time">Yesterday</span>
+  </li>
+  
+  <li class="chat">
+    <img src="./img/3d-cartoon-dj-illustration_23-2151688641.jpg" alt="avatar">
+    <div>
+      <span class="chat-name"> Farah </span>
+      <span class="last-msg">did u knew that ?</span>
+    </div>
+    <span class="chat-time">Yesterday</span>
+  </li>
+  
+  <li class="chat">
+    <img src="./img/3d-cartoon-style-character_23-2151033995.jpg" alt="avatar">
+    <div>
+      <span class="chat-name"> Eman </span>
+      <span class="last-msg">✔✔ okay !</span>
+    </div>
+    <span class="chat-time">Yesterday</span>
+  </li>
+  
+  <li class="chat">
+    <img src="./img/3d-rendering-girl-playing-guitar_23-2150898621 (1).jpg" alt="avatar">
+    <div>
+      <span class="chat-name">Noursan</span>
+      <span class="last-msg"> you reacted 💓 to: "okay🥰"</span>
+    </div>
+    <span class="chat-time">Thursday</span>
+  </li>
+  
+  <li class="chat">
+    <img src="./img/_ (1).jpeg" alt="avatar">
+    <div>
+      <span class="chat-name">project</span>
+      <span class="last-msg">Hadeel: fr </span>
+    </div>
+    <span class="chat-time">Tusday</span>
+  </li>
+  
+  <li class="chat">
+    <i class="fa-solid fa-circle-user"></i>
+    <div>
+      <span class="chat-name"> +962 7 9999 9999 </span>
+      <span class="last-msg">your uber is here</span>
+    </div>
+    <span class="chat-time">Monday</span>
+  </li>
+</ul>
+
+  </div>
+
+  <!-- Main chat area -->
+   <main class="chat-window">
+    <div class="chat-header">
+     <i class="fa-solid fa-circle-user"></i>
+      <span class="chat-title">sos 👀</span>
+    </div>
+
+  <div class="messages">
+  <div class="msg received">
+    yo bestieeee 😭 wyd this weekend?
+    <span class="msg-meta">1:06 PM</span>
+  </div>
+
+  <div class="msg sent">
+    OMG hiiii 😭😭 nothing much tbh just tryna survive lol 💀<br>wyd?
+    <span class="msg-meta">1:10 PM <span class="checkmark">✔✔</span></span>
+  </div>
+
+  <div class="msg received">
+    wanna hang?? maybe brunch or smth 🤭
+    <span class="msg-meta">1:12 PM</span>
+  </div>
+
+  <div class="msg sent">
+    yessss pls I need to escape my house 😩<br>where u thinking?
+    <span class="msg-meta">1:14 PM <span class="checkmark">✔✔</span></span>
+  </div>
+
+  <div class="msg received">
+    that lil café downtown? the one w the aesthetic matcha 👀✨
+    <span class="msg-meta">1:16 PM</span>
+  </div>
+
+  <div class="msg sent">
+    UHHH yes. matcha + gossip = therapy 💅💚<br>I’m so down
+    <span class="msg-meta">1:18 PM <span class="checkmark">✔✔</span></span>
+  </div>
+
+  <div class="msg received">
+    say less 😎<br>sat @ 11? I’ll pick u up 🛵💨
+    <span class="msg-meta">1:19 PM</span>
+  </div>
+
+  <div class="msg sent">
+    ok bet 😌<br>I’ll wear smth cute in case we wanna flick up 📸
+    <span class="msg-meta">1:21 PM <span class="checkmark">✔✔</span></span>
+  </div>
+
+  <div class="msg received">
+    ugh ily 😂 can’t wait 😭
+    <span class="msg-meta">1:22 PM</span>
+  </div>
+
+  <div class="msg sent">
+    sameee 💕<br>we need a drama update session too lol
+    <span class="msg-meta">1:23 PM <span class="checkmark">✔✔</span></span>
+  </div>
+</div>
+
+
+
+    <div class="chat-input">
+      <div class="input-icons">
+        <i class="fa-solid fa-plus"></i>
+        <i class="fa-solid fa-note-sticky"></i>
+      </div>
+      <input type="text" placeholder="Type a message">
+      <i class="fa-solid fa-microphone mic-icon"></i>
+    </div>
+  </main>
+</div>
+
+</body>
+</html>

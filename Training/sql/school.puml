@@ -1,0 +1,57 @@
+@startuml school
+skinparam class {
+  BackgroundColor #AED6F1
+  BorderColor Black
+}
+
+' --- Classes ---
+class Student {
+  - studentId : int
+  - firstName : string
+  - lastName : string
+  --
+  + enroll(subject: Subject) : void
+  + getMarks() : List<Mark>
+}
+
+class Group {
+  - groupId : int
+  - name : string
+  --
+  + addStudent(s: Student) : void
+}
+
+class Subject {
+  - subjectId : int
+  - title : string
+}
+
+class Teacher {
+  - teacherId : int
+  - firstName : string
+  - lastName : string
+}
+
+class Mark {
+  - markId : int
+  - studentId : int
+  - subjectId : int
+  - date : Date
+}
+
+class SubjectTeacher {
+  - subjectId : int
+  - teacherId : int
+  - groupId : int
+}
+
+' --- Relationships with multiplicities ---
+Group "1" -- "0..*" Student
+Student "1" -- "0..*" Mark
+Subject "1" -- "0..*" Mark
+
+Teacher "1" -- "0..*" SubjectTeacher
+Subject "1" -- "0..*" SubjectTeacher
+Group   "1" -- "0..*" SubjectTeacher
+
+@enduml
